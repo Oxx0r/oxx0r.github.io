@@ -17,21 +17,21 @@
         "name": "oxx_face_swap",
         "description": "⚡ Offline Face Swap für Windows, Linux & macOS. KI-basierter Gesichtstausch via GUI und CLI – 100% lokal ohne Cloud.",
         "html_url": "https://github.com/Oxx0r/oxx_face_swap",
-        "cover_image": null,
+        "cover_image": "https://raw.githubusercontent.com/oxx0r/oxx_face_swap/main/docs/beispiel.png",
         "latest_release_url": null
     },
     {
         "name": "TI4",
         "description": "Die ultimative digitale Umsetzung von Twilight Imperium IV für den Tabletop Simulator.",
         "html_url": "https://github.com/Oxx0r/TI4",
-        "cover_image": "https://raw.githubusercontent.com/oxx0r/TI4/master/Mods/Workshop/1288687076.png",
+        "cover_image": "https://raw.githubusercontent.com/oxx0r/TI4/main/Mods/Workshop/1288687076.png",
         "latest_release_url": "https://github.com/Oxx0r/TI4/releases/tag/v1.3.3"
     },
     {
         "name": "TI4-PabloPatch",
         "description": "Ein grafischer Mod-Patch für die Twilight Imperium IV Implementation im Tabletop Simulator. Dieser Patch ersetzt diverse Texturen und Anführer-Gesichter durch das \"Pablo\"-Design.",
         "html_url": "https://github.com/Oxx0r/TI4-PabloPatch",
-        "cover_image": "https://raw.githubusercontent.com/oxx0r/TI4-PabloPatch/master/Mods/Workshop/1288687076.png",
+        "cover_image": "https://raw.githubusercontent.com/oxx0r/TI4-PabloPatch/main/Mods/Workshop/1288687076.png",
         "latest_release_url": "https://github.com/Oxx0r/TI4-PabloPatch/releases/tag/v1.2.4"
     }
 ]
